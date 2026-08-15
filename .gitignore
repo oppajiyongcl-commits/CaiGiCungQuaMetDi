@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDEs / Editors
+.vscode/
+.idea/
+
+# Node / Logs (if expanded later)
+node_modules/
+*.log

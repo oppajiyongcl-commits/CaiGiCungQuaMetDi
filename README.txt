@@ -1,0 +1,1 @@
+Lưu các hình ảnh của website (như hero-nail.webp) vào thư mục này.
